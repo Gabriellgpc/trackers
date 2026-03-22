@@ -3759,6 +3759,10 @@ dependencies = [
 ]
 
 [package.optional-dependencies]
+appearance = [
+    { name = "timm" },
+    { name = "torch" },
+]
 detection = [
     { name = "inference-models" },
 ]
@@ -3796,8 +3800,10 @@ requires-dist = [
     { name = "rich", specifier = ">=13.0.0" },
     { name = "scipy", specifier = ">=1.13.1" },
     { name = "supervision", specifier = ">=0.26.1" },
+    { name = "timm", marker = "extra == 'appearance'", specifier = ">=1.0.0" },
+    { name = "torch", marker = "extra == 'appearance'", specifier = ">=2.0.0" },
 ]
-provides-extras = ["detection"]
+provides-extras = ["detection", "appearance"]
 
 [package.metadata.requires-dev]
 build = [
