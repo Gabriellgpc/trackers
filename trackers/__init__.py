@@ -7,7 +7,9 @@
 from __future__ import annotations
 
 from trackers.annotators.trace import MotionAwareTraceAnnotator
+from trackers.appearance.protocol import AppearanceExtractor
 from trackers.core.bytetrack.tracker import ByteTrackTracker
+from trackers.core.deephmsort.tracker import DeepHMSORTTracker
 from trackers.core.ocsort.tracker import OCSORTTracker
 from trackers.core.sort.tracker import SORTTracker
 from trackers.datasets.download import download_dataset
@@ -22,8 +24,10 @@ from trackers.motion.transformation import (
 from trackers.utils.converters import xcycsr_to_xyxy, xyxy_to_xcycsr
 
 __all__ = [
+    "AppearanceExtractor",
     "ByteTrackTracker",
     "CoordinatesTransformation",
+    "DeepHMSORTTracker",
     "Dataset",
     "DatasetAsset",
     "DatasetSplit",

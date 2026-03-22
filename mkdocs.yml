@@ -125,6 +125,7 @@ nav:
     - SORT: trackers/sort.md
     - ByteTrack: trackers/bytetrack.md
     - OC-SORT: trackers/ocsort.md
+    - Deep HM-SORT: trackers/deephmsort.md
   - API Reference:
     - Trackers: api/trackers.md
     - Motion: api/motion.md

@@ -12,6 +12,14 @@
 
 ::: trackers.core.ocsort.tracker.OCSORTTracker
 
+## Deep HM-SORT
+
+::: trackers.core.deephmsort.tracker.DeepHMSORTTracker
+
+## Appearance
+
+::: trackers.appearance.protocol.AppearanceExtractor
+
 ## Utilities
 
 ::: trackers.utils.converters.xyxy_to_xcycsr
